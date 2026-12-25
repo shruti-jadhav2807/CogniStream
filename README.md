@@ -1,6 +1,3 @@
-# CogniStream
-Developer Flow-State &amp; Cognitive Load Analytics – Data Analytics Internship Project at Infotact Solutions.
-
 # 🧠 CogniStream – Developer Flow-State & Cognitive Load Analytics
 
 **Internship Organization:** Infotact Solutions  
